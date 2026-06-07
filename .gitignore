@@ -1,0 +1,54 @@
+# Environment & Virtual Environments
+.env
+.env.local
+.venv/
+venv/
+ENV/
+env/
+.node/
+
+# Node
+node_modules/
+client/node_modules/
+server/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build & Distribution
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+backend*.log
+frontend*.log
+
+# Temporary files
+tmp_*.py
+*.tmp
+.tmp/
+
+# OS
+Thumbs.db
+.DS_Store

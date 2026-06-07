@@ -1,0 +1,11 @@
+{
+  "name": "stock-market-ai",
+  "private": true,
+  "scripts": {
+    "install-client": "npm install --prefix client",
+    "client-dev": "npm run dev --prefix client",
+    "client-build": "npm run build --prefix client",
+    "dev": "powershell -ExecutionPolicy Bypass -File ./start-dev.ps1"
+  },
+  "devDependencies": {}
+}
