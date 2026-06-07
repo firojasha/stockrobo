@@ -1,0 +1,14 @@
+# FastAPI Framework
+fastapi==0.112.0
+
+# ASGI Server
+uvicorn[standard]==0.24.0
+
+# HTTP Client
+httpx==0.28.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# XML Parsing (for RSS feeds)
+xmltodict==0.15.0

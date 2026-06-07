@@ -1,0 +1,250 @@
+:root {
+  color-scheme: dark;
+  --bg: #07101f;
+  --surface: #0e1b33;
+  --surface-2: #142944;
+  --text: #eaf4ff;
+  --muted: #9bb3d6;
+  --positive: #2ecc71;
+  --negative: #ff6b6b;
+  --accent: #3fa7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at top, #102442 0%, #07101f 45%);
+  color: var(--text);
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 700px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: transform 150ms ease, opacity 150ms ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+
+.error {
+  color: #ff8f8f;
+}
+
+.index-selector {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  background: linear-gradient(180deg, rgba(14, 27, 51, 0.6), rgba(11, 18, 37, 0.7));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+}
+
+.index-selector label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.index-selector select {
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(63, 167, 255, 0.3);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: border-color 150ms ease, background 150ms ease;
+  min-width: 180px;
+}
+
+.index-selector select:hover:not(:disabled) {
+  border-color: rgba(63, 167, 255, 0.6);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.index-selector select:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.index-selector select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.index-selector select option {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.grid-section {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(14, 27, 51, 0.96), rgba(11, 18, 37, 0.98));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.index-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.index-card strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.change {
+  font-weight: 600;
+}
+
+.positive {
+  color: var(--positive);
+}
+
+.negative {
+  color: var(--negative);
+}
+
+.small {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+.signal-card pre {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  font-size: 0.97rem;
+  margin: 0 0 14px;
+}
+
+.disclaimer {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.news-section h2 {
+  margin-bottom: 16px;
+}
+
+.news-list {
+  display: grid;
+  gap: 12px;
+}
+
+.news-card {
+  display: block;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 150ms ease, border-color 150ms ease;
+}
+
+.news-card:hover {
+  transform: translateY(-2px);
+  border: 1px solid rgba(63, 167, 255, 0.35);
+}
+
+.news-card strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.news-card span {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .grid-section {
+    grid-template-columns: 1fr;
+  }
+  .market-grid {
+    grid-template-columns: 1fr;
+  }
+}
